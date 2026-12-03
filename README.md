@@ -81,10 +81,24 @@ On the chronological holdout evaluation, tree and gradient-boosted ensembles sub
 
 ### 1. Run Unit & API Tests
 
+**Windows (PowerShell):**
 ```powershell
-cd C:\Users\user\OneDrive\Documents\Desktop\Modiri\telecom_space_weather_pipeline
-$env:PYTHONPATH = "src"
-pytest -v
+git clone [https://github.com/mokaila27-cloud/telco-network-signal-intelligence.git](https://github.com/mokaila27-cloud/telco-network-signal-intelligence.git)
+cd telco-network-signal-intelligence
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+pip install --upgrade pip
+pip install -r requirements.txt
+```
+
+**Mac/Linux: **
+```bash
+git clone [https://github.com/mokaila27-cloud/telco-network-signal-intelligence.git](https://github.com/mokaila27-cloud/telco-network-signal-intelligence.git)
+cd telco-network-signal-intelligence
+python3 -m venv .venv
+source .venv/bin/activate
+pip install --upgrade pip
+pip install -r requirements.txt
 ```
 
 ### 2. Run Pipeline, SHAP & Ablation
