@@ -1,0 +1,4 @@
+model,pr_auc,roc_auc,precision_c1,recall_c1,f1_c1
+LogisticRegression_balanced,0.9973,0.9608,1.0,0.7749,0.8732
+RandomForest_balanced,0.9994,0.9927,0.9931,0.9983,0.9956
+HistGradientBoosting,0.9995,0.9939,0.9948,1.0,0.9974

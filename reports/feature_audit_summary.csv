@@ -1,0 +1,24 @@
+,dtype,n_missing,pct_missing,n_unique
+timestamp,datetime64[us],0,0.0,3060
+cell_id,str,0,0.0,20
+cell_type,str,0,0.0,3
+slice_type,str,0,0.0,4
+throughput_mbps,float64,0,0.0,2989
+latency_ms,float64,0,0.0,2648
+packet_loss_pct,float64,0,0.0,2381
+handover_count,int64,0,0.0,13
+rsrp_dbm,float64,0,0.0,501
+rsrq_db,float64,0,0.0,1413
+prb_utilization_pct,float64,0,0.0,749
+active_users,int64,0,0.0,139
+sla_compliant,int64,0,0.0,2
+timestamp_utc,"datetime64[us, UTC]",0,0.0,3060
+throughput_mbps_lag_1m,float64,0,0.0,2986
+latency_ms_lag_1m,float64,0,0.0,2659
+packet_loss_pct_lag_1m,float64,0,0.0,2383
+prb_utilization_pct_lag_1m,float64,0,0.0,750
+dst,float64,0,0.0,28
+kp,float64,0,0.0,9
+dst_lag_1h,float64,0,0.0,28
+dst_lag_3h,float64,0,0.0,28
+kp_lag_3h,float64,0,0.0,9
