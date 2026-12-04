@@ -91,16 +91,6 @@ python -m pip install --upgrade pip
 pip install -r requirements.txt
 ```
 
-#**Mac/Linux:**
-#```bash
-#git clone https://github.com/mokaila27-cloud/telco-network-signal-intelligence.git
-#cd telco-network-signal-intelligence
-#python3 -m venv .venv
-#source .venv/bin/activate
-#python -m pip install --upgrade pip
-#pip install -r requirements.txt
-#```
-
 ### 2. Run Pipeline, SHAP & Ablation
 
 **Windows (PowerShell):**
@@ -110,13 +100,6 @@ pytest -v
 $env:PYTHONPATH = "src"
 python src/pipeline.py
 python src/ablation.py
-```
-
-**Mac/Linux:**
-```linux/Mac
-PYTHONPATH=src pytest -v
-PYTHONPATH=src python src/pipeline.py
-PYTHONPATH=src python src/ablation.py
 ```
 
 Optional flags (powershell, linux/bash, MacOS) for `src/pipeline.py`:
@@ -130,10 +113,6 @@ Optional flags (powershell, linux/bash, MacOS) for `src/pipeline.py`:
 ```powershell
 $env:PYTHONPATH = "src"
 uvicorn src.api:app --reload --port 8000
-```
-**Mac/Linux, Bash: **
-```linux/bash, Mac
-PYTHONPATH=src uvicorn src.api:app --reload --port 8000
 ```
 
 * Health check: `GET http://127.0.0.1:8000/health`
