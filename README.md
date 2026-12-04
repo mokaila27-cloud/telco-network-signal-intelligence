@@ -118,7 +118,7 @@ While the API above is runing, you can open a new powershell terminal to obtain 
 * Health check: `GET http://127.0.0.1:8000/health`
 * Interactive Swagger UI: `http://127.0.0.1:8000/docs`
 * Inference endpoint: Copy and paste onto a shell terminal -
-* ```powershell
+```powershell
 $body = @{
   cell_type = "macro"
   slice_type = "URLLC"
@@ -137,6 +137,7 @@ $body = @{
   kp_lag_3h = 2.6667
 } | ConvertTo-Json
 Invoke-RestMethod -Uri "[http://127.0.0.1:8000/predict](http://127.0.0.1:8000/predict)" -Method Post -ContentType "application/json" -Body $body
+```
 
 ### 4. Optional: Run with Docker (Containerized API)
 
