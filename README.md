@@ -91,7 +91,7 @@ python -m pip install --upgrade pip
 pip install -r requirements.txt
 ```
 
-**Mac/Linux: **
+**Mac/Linux:**
 ```bash
 git clone https://github.com/mokaila27-cloud/telco-network-signal-intelligence.git
 cd telco-network-signal-intelligence
@@ -112,7 +112,7 @@ python src/pipeline.py
 python src/ablation.py
 ```
 
-**Mac/Linux: **
+**Mac/Linux:**
 ```linux/Mac
 PYTHONPATH=src pytest -v
 PYTHONPATH=src python src/pipeline.py
