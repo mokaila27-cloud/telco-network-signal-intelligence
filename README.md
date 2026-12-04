@@ -114,7 +114,7 @@ Optional flags (powershell, linux/bash, MacOS) for `src/pipeline.py`:
 $env:PYTHONPATH = "src"
 uvicorn src.api:app --reload --port 8000
 ```
-
+While the API above is runing, you can open a new powershell terminal to obtain the heallth, the UI and interactive endpoint by running:
 * Health check: `GET http://127.0.0.1:8000/health`
 * Interactive Swagger UI: `http://127.0.0.1:8000/docs`
 * Inference endpoint: `POST http://127.0.0.1:8000/predict`
