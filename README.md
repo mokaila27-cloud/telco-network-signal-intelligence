@@ -140,9 +140,18 @@ PYTHONPATH=src uvicorn src.api:app --reload --port 8000
 * Interactive Swagger UI: `http://127.0.0.1:8000/docs`
 * Inference endpoint: `POST http://127.0.0.1:8000/predict`
 
-### 4. Build the Docker Image
+### 4. Optional: Run with Docker (Containerized API)
 
-```powershell, bash/linux, Mac
+If you want to run the FastAPI inference service inside a container instead of directly in Python, you must have **Docker** installed and running first:
+
+* **Windows:** Install **Docker Desktop** (with the **WSL 2** backend enabled), start Docker Desktop from the Start menu, and wait until the engine is running.
+* **macOS:** Install **Docker Desktop for Mac** and launch it so the Docker daemon is active.
+* **Linux:** Install **Docker Engine** (`docker.io` / `docker-ce`) and start the daemon (`sudo systemctl start docker`).
+
+Once Docker is running, build and run the image from the repository root:
+
+```bash, linux, Macos
 docker build -f docker/Dockerfile -t telco-sla-api .
 docker run --rm -p 8000:8000 telco-sla-api
-```
+
+
