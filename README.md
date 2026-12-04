@@ -111,7 +111,7 @@ python src/pipeline.py
 python src/ablation.py
 ```
 
-```Linux/Mac
+```linux/Mac
 PYTHONPATH=src pytest -v
 PYTHONPATH=src python src/pipeline.py
 PYTHONPATH=src python src/ablation.py
