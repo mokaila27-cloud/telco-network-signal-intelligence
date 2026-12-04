@@ -103,6 +103,7 @@ pip install -r requirements.txt
 
 ### 2. Run Pipeline, SHAP & Ablation
 
+**Windows (PowerShell):**
 ```powershell
 $env:PYTHONPATH = "src"
 pytest -v
@@ -111,6 +112,7 @@ python src/pipeline.py
 python src/ablation.py
 ```
 
+**Mac/Linux: **
 ```linux/Mac
 PYTHONPATH=src pytest -v
 PYTHONPATH=src python src/pipeline.py
@@ -124,11 +126,12 @@ Optional flags (powershell, linux/bash, MacOS) for `src/pipeline.py`:
 
 ### 3. Start the FastAPI Inference Server
 
+**Windows (PowerShell):**
 ```powershell
 $env:PYTHONPATH = "src"
 uvicorn src.api:app --reload --port 8000
 ```
-
+**Mac/Linux, Bash: **
 ```linux/bash, Mac
 PYTHONPATH=src uvicorn src.api:app --reload --port 8000
 ```
