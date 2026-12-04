@@ -86,7 +86,7 @@ On the chronological holdout evaluation, tree and gradient-boosted ensembles sub
 git clone https://github.com/mokaila27-cloud/telco-network-signal-intelligence.git
 cd telco-network-signal-intelligence
 python -m venv .venv
-source .venv/Scripts/activate
+.\.venv\Scripts\Activate.ps1
 python -m pip install --upgrade pip
 pip install -r requirements.txt
 ```
@@ -95,9 +95,8 @@ pip install -r requirements.txt
 ```bash
 git clone https://github.com/mokaila27-cloud/telco-network-signal-intelligence.git
 cd telco-network-signal-intelligence
-ls -la #to cofirm if all the files are there, esp. requiremnts.txt
-python -m venv .venv
-source .venv/Scripts/activate
+python3 -m venv .venv
+source .venv/bin/activate
 python -m pip install --upgrade pip
 pip install -r requirements.txt
 ```
@@ -106,11 +105,19 @@ pip install -r requirements.txt
 
 ```powershell
 $env:PYTHONPATH = "src"
+pytest -v
+$env:PYTHONPATH = "src"
 python src/pipeline.py
 python src/ablation.py
 ```
 
-Optional flags for `src/pipeline.py`:
+```Linux/Mac
+PYTHONPATH=src pytest -v
+PYTHONPATH=src python src/pipeline.py
+PYTHONPATH=src python src/ablation.py
+```
+
+Optional flags (powershell, linux/bash, MacOS) for `src/pipeline.py`:
 * `--force-download`: Refresh cached space weather files from GFZ and Kyoto WDC.
 * `--skip-eda`: Skip generating EDA audit tables and correlation plots.
 * `--skip-shap`: Skip computing SHAP attribution tables and figures.
@@ -122,12 +129,17 @@ $env:PYTHONPATH = "src"
 uvicorn src.api:app --reload --port 8000
 ```
 
+```linux/bash, Mac
+PYTHONPATH=src uvicorn src.api:app --reload --port 8000
+```
+
 * Health check: `GET http://127.0.0.1:8000/health`
 * Interactive Swagger UI: `http://127.0.0.1:8000/docs`
 * Inference endpoint: `POST http://127.0.0.1:8000/predict`
 
 ### 4. Build the Docker Image
 
-```powershell
+```powershell, bash/linux, Mac
 docker build -f docker/Dockerfile -t telco-sla-api .
+docker run --rm -p 8000:8000 telco-sla-api
 ```
