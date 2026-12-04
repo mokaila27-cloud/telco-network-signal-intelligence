@@ -1,5 +1,6 @@
 import logging
 from pathlib import Path
+from typing import Optional
 
 import pandas as pd
 from sklearn.compose import ColumnTransformer
@@ -117,7 +118,7 @@ def _evaluate_feature_set(
 
 
 def run_ablation(
-    model_df: pd.DataFrame | None = None,
+    model_df: Optional[pd.DataFrame] = None,
     output_dir: Path = REPORTS_DIR,
 ) -> pd.DataFrame:
     """
@@ -186,4 +187,4 @@ if __name__ == "__main__":
     )
     table = run_ablation()
     print("\n=== 5G KPIs Only vs. 5G + Space Weather Ablation ===")
-    print(table.to_string())
+    print(table.to_string())README
