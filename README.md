@@ -117,7 +117,26 @@ uvicorn src.api:app --reload --port 8000
 While the API above is runing, you can open a new powershell terminal to obtain the heallth, the UI and interactive endpoint by running:
 * Health check: `GET http://127.0.0.1:8000/health`
 * Interactive Swagger UI: `http://127.0.0.1:8000/docs`
-* Inference endpoint: `POST http://127.0.0.1:8000/predict`
+* Inference endpoint: Copy and paste onto a shell terminal -
+* ```powershell
+$body = @{
+  cell_type = "macro"
+  slice_type = "URLLC"
+  packet_loss_pct = 1.8
+  handover_count = 2
+  rsrp_dbm = -98.0
+  rsrq_db = -12.5
+  prb_utilization_pct = 84.0
+  active_users = 145
+  latency_ms_lag_1m = 28.0
+  packet_loss_pct_lag_1m = 1.2
+  prb_utilization_pct_lag_1m = 79.0
+  kp = 3.3333
+  dst_lag_1h = -28.0
+  dst_lag_3h = -20.0
+  kp_lag_3h = 2.6667
+} | ConvertTo-Json
+Invoke-RestMethod -Uri "[http://127.0.0.1:8000/predict](http://127.0.0.1:8000/predict)" -Method Post -ContentType "application/json" -Body $body
 
 ### 4. Optional: Run with Docker (Containerized API)
 
