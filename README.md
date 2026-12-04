@@ -83,21 +83,22 @@ On the chronological holdout evaluation, tree and gradient-boosted ensembles sub
 
 **Windows (PowerShell):**
 ```powershell
-git clone [https://github.com/mokaila27-cloud/telco-network-signal-intelligence.git](https://github.com/mokaila27-cloud/telco-network-signal-intelligence.git)
+git clone https://github.com/mokaila27-cloud/telco-network-signal-intelligence.git
 cd telco-network-signal-intelligence
 python -m venv .venv
-.\.venv\Scripts\Activate.ps1
-pip install --upgrade pip
+source .venv/Scripts/activate
+python -m pip install --upgrade pip
 pip install -r requirements.txt
 ```
 
 **Mac/Linux: **
 ```bash
-git clone [https://github.com/mokaila27-cloud/telco-network-signal-intelligence.git](https://github.com/mokaila27-cloud/telco-network-signal-intelligence.git)
+git clone https://github.com/mokaila27-cloud/telco-network-signal-intelligence.git
 cd telco-network-signal-intelligence
-python3 -m venv .venv
-source .venv/bin/activate
-pip install --upgrade pip
+ls -la #to cofirm if all the files are there, esp. requiremnts.txt
+python -m venv .venv
+source .venv/Scripts/activate
+python -m pip install --upgrade pip
 pip install -r requirements.txt
 ```
 
