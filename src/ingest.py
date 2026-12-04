@@ -2,7 +2,7 @@ import json
 import logging
 from pathlib import Path
 from urllib.request import urlopen
-
+from typing import Optional
 import kagglehub
 import numpy as np
 import pandas as pd
