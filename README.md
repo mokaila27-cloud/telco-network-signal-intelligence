@@ -91,15 +91,15 @@ python -m pip install --upgrade pip
 pip install -r requirements.txt
 ```
 
-**Mac/Linux:**
-```bash
-git clone https://github.com/mokaila27-cloud/telco-network-signal-intelligence.git
-cd telco-network-signal-intelligence
-python3 -m venv .venv
-source .venv/bin/activate
-python -m pip install --upgrade pip
-pip install -r requirements.txt
-```
+#**Mac/Linux:**
+#```bash
+#git clone https://github.com/mokaila27-cloud/telco-network-signal-intelligence.git
+#cd telco-network-signal-intelligence
+#python3 -m venv .venv
+#source .venv/bin/activate
+#python -m pip install --upgrade pip
+#pip install -r requirements.txt
+#```
 
 ### 2. Run Pipeline, SHAP & Ablation
 
