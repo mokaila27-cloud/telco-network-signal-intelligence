@@ -41,7 +41,7 @@ def fetch_5g_network_data() -> pd.DataFrame:
     return df
 
 
-def _decode_kp_code(code: str) -> float | None:
+def _decode_kp_code(code: str) -> Optional[float]:
     code = code.strip()
     if len(code) != 2 or not code.isdigit():
         return None
